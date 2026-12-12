@@ -1,7 +1,7 @@
 * {margin: 0; padding: 0; box-sizing: border-box;}
 body {
 	min-width: 320px;
-	background-color: #bf0;
+	background-color: #bff;
 	user-select: none;
 	padding-top: 50px;
 	color: #fff;
@@ -29,10 +29,10 @@ input {
 }
 
 #input2, #input3 {
-	margin-left: 14px;
+	margin-left: 20px;
 }
 #input4 {
-	margin-left: 15px;
+	margin-left: 18px;
 }
 #inputKyrs {
 	margin-top: 50px;
